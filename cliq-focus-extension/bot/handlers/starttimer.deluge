@@ -1,0 +1,12 @@
+userEmail = user.get("email");
+currentTime = zoho.currenttime;
+currentDate = zoho.currentdate;
+
+record = Map();
+record.put("user_email", userEmail);
+record.put("start_time", currentTime);
+record.put("date", currentDate);
+
+insert = zoho.datastore.create("WorkTimers", record);
+
+return {"status": "success", "message": "Timer started"};

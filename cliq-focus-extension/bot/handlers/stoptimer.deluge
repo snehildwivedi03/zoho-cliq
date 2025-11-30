@@ -1,0 +1,27 @@
+form = Map();
+form.put("type", "form");
+form.put("title", "Daily Check-in");
+form.put("name", "daily_checkin_form");
+form.put("hint", "How are you feeling today?");
+form.put("button_label", "Submit");
+
+inputs = List();
+
+moodInput = Map();
+moodInput.put("name", "mood");
+moodInput.put("label", "Current Mood");
+moodInput.put("type", "select");
+moodInput.put("options", {"Focused", "Tired", "Energetic", "Distracted"});
+inputs.add(moodInput);
+
+prodInput = Map();
+prodInput.put("name", "productivity");
+prodInput.put("label", "Productivity (1-10)");
+prodInput.put("type", "slider");
+prodInput.put("min", "1");
+prodInput.put("max", "10");
+inputs.add(prodInput);
+
+form.put("inputs", inputs);
+
+return form;

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Focus Timer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://js.zohostatic.com/cliq/v1/extension_sdk.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h3>Focus Timer</h3>
+        <label class="switch">
+          <input type="checkbox" id="theme-toggle" />
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <div class="timer-display">
+        <span id="minutes">25</span>:<span id="seconds">00</span>
+      </div>
+
+      <div class="controls">
+        <button id="start-btn" class="btn primary">Start Focus</button>
+        <button id="stop-btn" class="btn danger" disabled>Stop</button>
+      </div>
+
+      <div class="stats">
+        <p>Today's Total Focus</p>
+        <h2 id="total-minutes">0 min</h2>
+      </div>
+
+      <div id="status-message" class="hidden"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

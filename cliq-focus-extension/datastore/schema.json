@@ -1,0 +1,31 @@
+{
+  "tables": [
+    {
+      "name": "Employees",
+      "columns": [
+        { "name": "email", "type": "string", "unique": true },
+        { "name": "name", "type": "string" },
+        { "name": "zuid", "type": "string" }
+      ]
+    },
+    {
+      "name": "WorkTimers",
+      "columns": [
+        { "name": "user_email", "type": "string" },
+        { "name": "start_time", "type": "datetime" },
+        { "name": "end_time", "type": "datetime" },
+        { "name": "duration_minutes", "type": "integer" },
+        { "name": "date", "type": "date" }
+      ]
+    },
+    {
+      "name": "DailyPolls",
+      "columns": [
+        { "name": "user_email", "type": "string" },
+        { "name": "poll_date", "type": "date" },
+        { "name": "mood", "type": "string" },
+        { "name": "productivity_score", "type": "integer" }
+      ]
+    }
+  ]
+}

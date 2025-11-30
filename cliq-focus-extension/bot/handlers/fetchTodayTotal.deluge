@@ -1,0 +1,21 @@
+// fetchTodayTotal.deluge
+// Returns the total focus minutes for the logged-in employee for today
+
+employeeId = zoho.loginuser.get("id"); // adjust if your employee ID stored differently
+todayDate = zoho.currentdate;
+
+records = DailyCheckins[employee_id == employeeId && date == todayDate];
+
+if(records.size() > 0)
+{
+    totalHours = records.get(0).get("total_hours");
+    if(totalHours == null) { totalHours = 0; }
+    totalMinutes = totalHours * 60;
+}
+else
+{
+    totalMinutes = 0;
+}
+
+info "Today's total focus minutes: " + totalMinutes;
+return {"status":"success", "total_minutes": Math.round(totalMinutes)};

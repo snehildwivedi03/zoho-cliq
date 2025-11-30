@@ -1,0 +1,50 @@
+{
+  "manifestVersion": "1.0",
+  "id": "focus_timer_extension",
+  "name": "Focus Timer & Polls",
+  "description": "Productivity tool for focus tracking and daily check-ins",
+  "version": "1.0.0",
+  "widgets": [
+    {
+      "name": "FocusTimer",
+      "location": "widget_panel",
+      "url": "https://your-hosting-url.com/index.html",
+      "icon": "https://your-hosting-url.com/icon.png"
+    }
+  ],
+  "bots": [
+    {
+      "name": "FocusBot",
+      "description": "Handles daily check-ins",
+      "handler": "focusbot_handler"
+    }
+  ],
+  "commands": [
+    {
+      "name": "dailycheckin",
+      "description": "Trigger daily mood poll",
+      "handler": "dailycheckin_handler"
+    }
+  ],
+  "functions": [
+    {
+      "name": "starttimer",
+      "type": "deluge"
+    },
+    {
+      "name": "stoptimer",
+      "type": "deluge"
+    },
+    {
+      "name": "fetchTodayTotal",
+      "type": "deluge"
+    },
+    {
+      "name": "postDailyPoll",
+      "type": "deluge"
+    }
+  ],
+  "datastore": {
+    "tables": ["Employees", "WorkTimers", "DailyPolls"]
+  }
+}

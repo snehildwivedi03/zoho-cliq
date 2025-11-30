@@ -1,0 +1,19 @@
+userEmail = user.get("email");
+currentDate = zoho.currentdate;
+
+// Get all sessions for this user for today
+criteria = "user_email == '" + userEmail + "' && date == '" + currentDate + "'";
+todaySessions = zoho.datastore.get("WorkTimers", criteria);
+
+totalMin = 0;
+
+for each session in todaySessions
+{
+    // Sum up the duration
+    if(session.get("duration_minutes") != null)
+    {
+        totalMin = totalMin + session.get("duration_minutes");
+    }
+}
+
+return {"totalMinutes": totalMin};

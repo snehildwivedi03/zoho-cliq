@@ -1,0 +1,7 @@
+{
+  "name": "dailycheckin",
+  "hint": "Start your daily check-in poll",
+  "scope": "personal",
+  "access_permission": "all_users",
+  "handler": "dailycheckin"
+}

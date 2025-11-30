@@ -1,0 +1,5 @@
+channelName = "general";
+message = Map();
+message.put("text", "Good morning team! ☀️ Time for your daily focus check-in. Type /dailycheckin to start.");
+
+zoho.cliq.postToChannel(channelName, message);

@@ -1,0 +1,16 @@
+// This function runs when the form is submitted
+values = form.get("values");
+userEmail = user.get("email");
+
+// Create the record map
+pollRecord = Map();
+pollRecord.put("user_email", userEmail);
+pollRecord.put("poll_date", zoho.currentdate);
+pollRecord.put("mood", values.get("mood").get("value")); 
+pollRecord.put("productivity_score", values.get("productivity"));
+
+// Save to Datastore
+zoho.datastore.create("DailyPolls", pollRecord);
+
+// meaningful response to the user
+return Map("text", "Thanks for checking in! Your mood (" + values.get("mood").get("value") + ") has been recorded. ✅");

@@ -1,0 +1,7 @@
+{
+  "name": "FocusBot",
+  "description": "Helps you stay focused and tracks daily check-ins.",
+  "image": "https://your-image-url.com/bot.png",
+  "access_permission": "all_users",
+  "callback_handler": "focusbot_handler"
+}
